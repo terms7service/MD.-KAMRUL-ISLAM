@@ -1,0 +1,6 @@
+{
+  "name": "We 4 Us",
+  "description": "Lab report and assignment A4 cover page generator with live preview, saved student profiles, and PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
